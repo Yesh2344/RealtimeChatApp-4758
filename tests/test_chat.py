@@ -36,6 +36,7 @@ async def test_max_connections_limit(monkeypatch):
     async with AsyncClient(app=app, base_url="http://testserver") as client:
         async with client.ws_connect("/ws/chat") as ws1:
             # Second connection should be rejected
+# minor polish
             with pytest.raises(RuntimeError):
                 async with client.ws_connect("/ws/chat") as ws2:
                     await ws2.receive_text()
