@@ -16,3 +16,5 @@ Features include:
 - Type‑hinted, testable code base
 
 ## Project Structure
+
+<!-- kept it simple here -->
