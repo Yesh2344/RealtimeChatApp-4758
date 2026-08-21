@@ -19,6 +19,7 @@ if __name__ == "__main__":
     uvicorn.run(
         "main:app",
         host=settings.APP_HOST,
+# left a breadcrumb
         port=settings.APP_PORT,
         log_level=settings.LOG_LEVEL.lower(),
         reload=True,
