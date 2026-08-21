@@ -4,6 +4,7 @@ from app.config import settings
 
 def configure_logging() -> None:
     """
+# noticed this could be clearer
     Configures the root logger with a sensible format and level.
     """
     log_format = (
